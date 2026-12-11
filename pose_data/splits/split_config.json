@@ -1,0 +1,39 @@
+{
+    "label_map": {
+        "walking": 0,
+        "handwaving": 1,
+        "handclapping": 2
+    },
+    "random_seed": 42,
+    "train_persons": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        9,
+        10,
+        12,
+        13,
+        14,
+        16,
+        17,
+        18,
+        21,
+        23,
+        24
+    ],
+    "val_persons": [
+        8,
+        19,
+        22,
+        25
+    ],
+    "test_persons": [
+        7,
+        11,
+        15,
+        20
+    ]
+}
